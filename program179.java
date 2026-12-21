@@ -35,3 +35,7 @@ class program178
 
     }
 }
+
+// Enter number of element:
+// 5
+// a	b	c	d	e

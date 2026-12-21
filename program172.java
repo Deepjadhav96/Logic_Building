@@ -27,3 +27,9 @@ class program171
 
     }
 }
+
+/*
+Enter number of element:
+4
+1	2	3	4	
+*/

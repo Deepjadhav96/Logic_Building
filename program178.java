@@ -20,7 +20,7 @@ class program178
             }
             else
             {
-                ;
+                
                 System.out.print(((iCnt / 2)+1)+"\t");
 
             }
@@ -43,3 +43,7 @@ class program178
 
     }
 }
+
+// Enter number of element:
+// 5    
+// 1	*	2	*	3	

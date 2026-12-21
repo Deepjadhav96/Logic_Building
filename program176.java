@@ -41,3 +41,7 @@ class program177
 
     }
 }
+
+// Enter number of element:
+// 4
+// 1	*	3	*	
